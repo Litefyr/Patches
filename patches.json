@@ -13,6 +13,13 @@
                 "url": "https://raw.githubusercontent.com/Litefyr/Patches/main/Throw403ExepctionOnUnauthorizedAccess.patch",
                 "depth": 1
             }
+        ],
+        "sitegeist/shelflife": [
+            {
+                "description": "Return of no document is found",
+                "url": "https://raw.githubusercontent.com/Litefyr/Patches/main/DocumentShelfLiveUpdater.patch",
+                "depth": 1
+            }
         ]
     }
 }

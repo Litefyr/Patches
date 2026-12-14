@@ -1,0 +1,12 @@
+--- a/Classes/ContentRepository/DocumentShelfLiveUpdater.old	2026-12-14 10:26:23
++++ b/Classes/ContentRepository/DocumentShelfLiveUpdater.php	2026-12-14 10:21:31
+@@ -80,6 +80,10 @@
+             $documentNode = FlowQuery::q($node)->closest('[instanceof Neos.Neos:Document]')->get(0);
+         }
+
++        if (!$documentNode) {
++            return;
++        }
++
+         $dimensionHash = $node->getNodeData()->getDimensionsHash();
+         $nodeIdentifier = $documentNode->getIdentifier();
